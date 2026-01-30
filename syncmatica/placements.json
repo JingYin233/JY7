@@ -1,0 +1,26 @@
+{
+  "placements": [
+    {
+      "id": "0a651eeb-33d0-4376-8c98-664978398551",
+      "file_name": "D_\\Software\\PCL2\\Snapshot 2.10.8\\.minecraft\\versions\\1.21.11-Fabric 0.18.4\\schematics\\1\\最简单结构丐版熔炉.litematic",
+      "display_name": "最简单结构丐版熔炉",
+      "hash": "217137bc-4b34-3b79-bd78-713693a21c29",
+      "origin": {
+        "position": [
+          -208,
+          50,
+          -112
+        ],
+        "dimension": "minecraft:overworld"
+      },
+      "rotation": "NONE",
+      "mirror": "NONE",
+      "owner": {
+        "uuid": "70081465-6b96-4b0f-9e55-c08cc659c4e8",
+        "name": "JingYin"
+      },
+      "litematicVersion": 7,
+      "dataVersion": 4671
+    }
+  ]
+}
