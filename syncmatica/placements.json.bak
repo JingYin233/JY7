@@ -1,0 +1,26 @@
+{
+  "placements": [
+    {
+      "id": "0fd40b83-9a42-49ef-ad9a-24f55d8fb010",
+      "file_name": "D_\\Software\\PCL2\\Snapshot 2.10.8\\.minecraft\\versions\\1.21.11-Fabric 0.18.4\\schematics\\1\\沼泽刷怪塔.litematic",
+      "display_name": "沼泽刷怪塔",
+      "hash": "2da01087-743b-3294-a7aa-af3a3e33d924",
+      "origin": {
+        "position": [
+          -1287,
+          56,
+          -1184
+        ],
+        "dimension": "minecraft:overworld"
+      },
+      "rotation": "CLOCKWISE_180",
+      "mirror": "NONE",
+      "owner": {
+        "uuid": "70081465-6b96-4b0f-9e55-c08cc659c4e8",
+        "name": "JingYin"
+      },
+      "litematicVersion": 7,
+      "dataVersion": 4671
+    }
+  ]
+}
