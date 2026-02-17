@@ -1,0 +1,26 @@
+{
+  "placements": [
+    {
+      "id": "636eb494-a619-43e5-82fe-be718852d286",
+      "file_name": "D_\\Software\\PCL2\\Snapshot 2.10.8\\.minecraft\\versions\\1.21.11-Fabric 0.18.4\\schematics\\1\\前期树场之王.litematic",
+      "display_name": "前期树场之王",
+      "hash": "b749b956-7789-3524-ada7-410729d60ddd",
+      "origin": {
+        "position": [
+          -217,
+          59,
+          -147
+        ],
+        "dimension": "minecraft:overworld"
+      },
+      "rotation": "NONE",
+      "mirror": "NONE",
+      "owner": {
+        "uuid": "70081465-6b96-4b0f-9e55-c08cc659c4e8",
+        "name": "JingYin"
+      },
+      "litematicVersion": 7,
+      "dataVersion": 4671
+    }
+  ]
+}
