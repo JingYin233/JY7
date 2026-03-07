@@ -1,0 +1,36 @@
+{
+  "stats": {
+    "minecraft:used": {
+      "minecraft:elytra": 1,
+      "minecraft:scaffolding": 25,
+      "minecraft:diamond_leggings": 1,
+      "minecraft:firework_rocket": 19,
+      "minecraft:diamond_chestplate": 1
+    },
+    "minecraft:custom": {
+      "minecraft:time_since_rest": 26330,
+      "minecraft:walk_one_cm": 8756,
+      "minecraft:leave_game": 2,
+      "minecraft:walk_under_water_one_cm": 108,
+      "minecraft:damage_taken": 37,
+      "minecraft:play_time": 26330,
+      "minecraft:jump": 212,
+      "minecraft:time_since_death": 26330,
+      "minecraft:aviate_one_cm": 279035,
+      "minecraft:sprint_one_cm": 9318,
+      "minecraft:open_chest": 6,
+      "minecraft:fall_one_cm": 1920,
+      "minecraft:swim_one_cm": 3944,
+      "minecraft:total_world_time": 26330,
+      "minecraft:fly_one_cm": 17958,
+      "minecraft:walk_on_water_one_cm": 123,
+      "minecraft:sneak_time": 162,
+      "minecraft:climb_one_cm": 16012
+    },
+    "minecraft:picked_up": {
+      "minecraft:firework_rocket": 64,
+      "minecraft:scaffolding": 33
+    }
+  },
+  "DataVersion": 4671
+}
